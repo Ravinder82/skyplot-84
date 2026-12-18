@@ -1,0 +1,13 @@
+{
+  "name": "skyplot-84",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive Sector 84 Gurugram terrace studio — 3D/2D planner, leak shield, and local shop costing. Built by Raavi Labs.",
+  "scripts": {
+    "audit": "node scripts/copy_density_audit.js . && node scripts/build_and_audit.mjs",
+    "build": "node scripts/build_and_audit.mjs && node --check bundle.js"
+  },
+  "author": "Ravinder Poonia · Raavi Labs (https://www.raavilabs.in)",
+  "license": "MIT"
+}

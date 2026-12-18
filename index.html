@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkyPlot 84 — Sector 84 Rooftop Planner</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141413'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='700' fill='%23fff'%3E84%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark">84</span>
+        <span>SkyPlot 84</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="./index.html" class="nav-link active">Overview</a>
+        <a href="./studio.html" class="nav-link">3D Studio</a>
+        <a href="./shield.html" class="nav-link">Leak Shield</a>
+        <a href="./suppliers.html" class="nav-link">Local Shops</a>
+        <a href="./guide.html" class="nav-link">Build Guide</a>
+      </nav>
+      <div class="nav-right">
+        <a href="./studio.html" class="nav-price-pill" id="nav-price-pill">B-14 · ₹3.54L</a>
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle color theme">Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-band">
+      <div class="hero-top-row">
+        <div class="hero-copy">
+          <span class="ds-eyebrow">SS Almeria · Sector 84, Gurugram</span>
+          <h1>Empty Roof to Rooftop Park.</h1>
+          <p class="hero-sub">Pick a Sector 84 plot for real costs, shops, and roof safety.</p>
+          <div class="hero-actions">
+            <a href="./studio.html" class="pill-btn primary">Open 3D Studio →</a>
+            <a href="./shield.html" class="pill-btn">Leak Shield</a>
+          </div>
+        </div>
+        <div class="kpi-strip">
+          <div class="kpi-chip">
+            <div class="k-label">Total Cost</div>
+            <div class="k-val" id="kpi-cost">₹3.54L</div>
+          </div>
+          <div class="kpi-chip">
+            <div class="k-label">Build Time</div>
+            <div class="k-val" id="kpi-days">16 Days</div>
+          </div>
+          <div class="kpi-chip safe" id="kpi-load-chip">
+            <div class="k-label">Roof Weight</div>
+            <div class="k-val" id="kpi-load">Safe · Medium</div>
+          </div>
+          <div class="kpi-chip">
+            <div class="k-label">Weekly Care</div>
+            <div class="k-val" id="kpi-care">18m / wk</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="map-heading">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">Sector 84 Roof Map</span>
+          <h2 id="map-heading">Plot B-14 Pre-Selected</h2>
+        </div>
+        <span class="gps-pill"><span class="dot-live"></span>28.4098° N, 76.9623° E</span>
+      </div>
+
+      <div class="sat-grid">
+        <div class="sat-stage">
+          <div class="sat-toolbar">
+            <span><strong>Cluster Roof View</strong> · Tap any plot</span>
+            <span id="sat-active-label">Plot B-14 · 46×30 ft</span>
+          </div>
+          <div class="sat-svg-wrap" id="sat-svg-wrap"></div>
+        </div>
+
+        <div class="extract-panel">
+          <div>
+            <span class="sec-tag">Switch Plot Size</span>
+            <div class="plot-selector" id="plot-selector"></div>
+          </div>
+
+          <div class="extract-metrics">
+            <div class="metric-box">
+              <div class="m-k">Usable Roof</div>
+              <div class="m-v" id="m-usable">1,198 sq.ft.</div>
+            </div>
+            <div class="metric-box">
+              <div class="m-k">Parapet Wall</div>
+              <div class="m-v" id="m-parapet">152 r.ft.</div>
+            </div>
+            <div class="metric-box">
+              <div class="m-k">Peak Sun</div>
+              <div class="m-v" id="m-sun">9.5 hrs / day</div>
+            </div>
+            <div class="metric-box">
+              <div class="m-k">Facing</div>
+              <div class="m-v" id="m-orient">South-East</div>
+            </div>
+          </div>
+
+          <a href="./studio.html" class="pill-btn primary">Customize in 3D Studio →</a>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="tiers-heading">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">Three Build Packages</span>
+          <h2 id="tiers-heading">Pick Your Rooftop Tier</h2>
+        </div>
+        <a href="./studio.html" class="pill-btn sm">Open 3D Studio →</a>
+      </div>
+
+      <div class="tiers-preview-grid" id="home-tiers-grid">
+        <a href="./studio.html?tier=essential" class="tier-preview-card">
+          <span class="sec-tag">Fast Start · 7 Days</span>
+          <h3>Essential · ₹1.68L</h3>
+          <p>Quick green roof with shade sail, timber deck, and auto drip.</p>
+        </a>
+        <a href="./studio.html?tier=signature" class="tier-preview-card featured">
+          <span class="sec-tag">Most Popular · 16 Days</span>
+          <h3>Signature · ₹3.54L</h3>
+          <p>Shaded pergola deck with drainage grid, dusk lights, and smart drip.</p>
+        </a>
+        <a href="./studio.html?tier=sanctuary" class="tier-preview-card">
+          <span class="sec-tag">Resort Grade · 25 Days</span>
+          <h3>Sanctuary · ₹6.28L</h3>
+          <p>Louvre pergola, cooling mist, tall palms, and outdoor pantry bar.</p>
+        </a>
+      </div>
+    </section>
+
+    <section aria-labelledby="explore-heading">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">Everything Included</span>
+          <h2 id="explore-heading">Four Clear Planning Tools</h2>
+        </div>
+      </div>
+
+      <div class="quick-nav-grid">
+        <a href="./studio.html" class="quick-nav-card">
+          <span class="sec-tag">01 · Interactive</span>
+          <h3>3D Studio</h3>
+          <p>Compare bare roof and finished park, day or dusk.</p>
+        </a>
+        <a href="./shield.html" class="quick-nav-card">
+          <span class="sec-tag">02 · Waterproofing</span>
+          <h3>Leak Shield</h3>
+          <p>Six protective layers that stop dampness and excess weight.</p>
+        </a>
+        <a href="./suppliers.html" class="quick-nav-card">
+          <span class="sec-tag">03 · Gurgaon Sourcing</span>
+          <h3>Local Shops</h3>
+          <p>Nine verified Gurgaon stores with live itemized pricing.</p>
+        </a>
+        <a href="./guide.html" class="quick-nav-card">
+          <span class="sec-tag">04 · Execution</span>
+          <h3>Build Guide</h3>
+          <p>Daily milestones and plants proven for 45°C summers.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div><strong>SkyPlot 84</strong> · Sector 84, Gurugram</div>
+      <div class="site-footer-links">
+        <a href="./index.html">Overview</a>
+        <a href="./studio.html">3D Studio</a>
+        <a href="./shield.html">Leak Shield</a>
+        <a href="./suppliers.html">Local Shops</a>
+        <a href="./guide.html">Build Guide</a>
+      </div>
+      <div><a href="https://www.raavilabs.in/softwares" target="_blank" rel="noopener">Built by Raavi Labs</a></div>
+    </div>
+  </footer>
+
+  <script src="./bundle.js"></script>
+</body>
+</html>

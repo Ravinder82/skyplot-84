@@ -1,0 +1,7 @@
+.DS_Store
+.qa_shots/
+node_modules/
+.vercel/
+RESEARCH_AND_SWARM_PLAN.md
+*.log
+*.tmp

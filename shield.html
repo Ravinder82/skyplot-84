@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leak Shield — SkyPlot 84</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141413'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='700' fill='%23fff'%3E84%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark">84</span>
+        <span>SkyPlot 84</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="./index.html" class="nav-link">Overview</a>
+        <a href="./studio.html" class="nav-link">3D Studio</a>
+        <a href="./shield.html" class="nav-link active">Leak Shield</a>
+        <a href="./suppliers.html" class="nav-link">Local Shops</a>
+        <a href="./guide.html" class="nav-link">Build Guide</a>
+      </nav>
+      <div class="nav-right">
+        <a href="./studio.html" class="nav-price-pill" id="nav-price-pill">B-14 · ₹3.54L</a>
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle color theme">Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">Zero Ceiling Dampness</span>
+          <h1>Six-Layer Roof Leak Shield</h1>
+          <p>Tap any layer to see how rain drains without harming your roof.</p>
+        </div>
+        <span class="gps-pill"><span class="dot-live"></span>48-Hour Water Test</span>
+      </div>
+
+      <div class="wp-grid">
+        <div class="wp-canvas">
+          <div id="wp-canvas-svg"></div>
+          <div class="soil-compare" aria-label="Soil weight comparison">
+            <div class="soil-bar-box">
+              <div class="sb-top">
+                <span>Heavy Wet Soil · Too Heavy</span>
+                <span style="color:var(--danger)">Strains Roof</span>
+              </div>
+              <div class="soil-bar"><div style="width:100%;background:var(--danger)"></div></div>
+            </div>
+            <div class="soil-bar-box">
+              <div class="sb-top">
+                <span>Light Roof Mix · Roof Safe</span>
+                <span style="color:var(--emerald)">Half Weight</span>
+              </div>
+              <div class="soil-bar"><div style="width:36%;background:var(--emerald)"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="wp-layers-list" id="wp-layers-list"></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="reels-heading">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">Common Mistakes Avoided</span>
+          <h2 id="reels-heading">Viral Reels vs Real Roofs</h2>
+          <p>Why social media garden videos fail in Gurgaon heat and monsoon rain.</p>
+        </div>
+      </div>
+      <div class="reel-grid" id="reel-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div><strong>SkyPlot 84</strong> · Sector 84, Gurugram</div>
+      <div class="site-footer-links">
+        <a href="./index.html">Overview</a>
+        <a href="./studio.html">3D Studio</a>
+        <a href="./shield.html">Leak Shield</a>
+        <a href="./suppliers.html">Local Shops</a>
+        <a href="./guide.html">Build Guide</a>
+      </div>
+      <div><a href="https://www.raavilabs.in/softwares" target="_blank" rel="noopener">Built by Raavi Labs</a></div>
+    </div>
+  </footer>
+
+  <script src="./bundle.js"></script>
+</body>
+</html>
